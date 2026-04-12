@@ -1,26 +1,12 @@
 body {
-  font-family: Arial, sans-serif;
-  background: linear-gradient(120deg, #4facfe, #00f2fe);
+  font-family: Arial;
   text-align: center;
-  margin: 0;
-  height: 100vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
-.container {
-  background: white;
-  padding: 30px;
-  border-radius: 12px;
-  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+  background: lightblue;
+  margin-top: 100px;
 }
 
 button {
-  padding: 10px 20px;
-  border: none;
+  padding: 10px;
   background: black;
   color: white;
-  cursor: pointer;
-  border-radius: 6px;
 }
